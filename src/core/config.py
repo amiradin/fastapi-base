@@ -35,6 +35,4 @@ class Settings(BaseSettings):
     db: DatabaseConfig
 
 
-settings = Settings()  # type: ignore
-print(settings.db.url)
-print(settings.db.echo)
+settings = Settings()
