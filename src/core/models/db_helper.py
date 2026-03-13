@@ -42,7 +42,7 @@ class DatabaseHelper:
             yield session
 
 
-dp_helper = DatabaseHelper(
+db_helper = DatabaseHelper(
     url=str(settings.db.url),
     echo=settings.db.echo,
     echo_pool=settings.db.echo_pool,
